@@ -1,0 +1,18 @@
+class StringReverser:
+    def __init__(self, sentence):
+        self.sentence = sentence
+
+    def reverse_words(self):
+        # Split the sentence into words
+        words = self.sentence.split()
+        # Reverse the list of words
+        reversed_words = words[::-1]
+        # Join them back into a string
+        return ' '.join(reversed_words)
+
+
+# Example usage
+text = "Python programming is fun"
+reverser = StringReverser(text)
+print("Original Sentence:", text)
+print("Reversed Sentence:", reverser.reverse_words())
